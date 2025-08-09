@@ -1,0 +1,8 @@
+Dual-Stream Progressive Neural Network Based on Cross Fusion in Image manipulation Localization
+
+1. import your datasets
+
+2. check setings
+
+3.  python train.py
+
